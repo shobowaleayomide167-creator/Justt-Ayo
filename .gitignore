@@ -1,0 +1,6 @@
+# Local editor settings
+.vscode/
+
+# Local preview and operating-system files
+Thumbs.db
+.DS_Store
