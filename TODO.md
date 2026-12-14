@@ -53,8 +53,8 @@ Work on one step at a time, in order. Read PRD.md before starting.
 ## Step 7: Save the Code on GitHub
 - [x] Review the project files for private information before uploading.
 - [x] Initialize Git if needed and commit the reviewed project files.
-- [ ] With the student's approval, upload the code to a private GitHub repository.
-- [ ] Verify that the correct files appear on GitHub.
+- [x] With the student's approval, upload the code to a private GitHub repository.
+- [x] Verify that the correct files appear on GitHub.
 
 ## Step 8: Publish the Website on Vercel
 - [ ] Sign in to Vercel with GitHub and import the repository with the student's approval.
